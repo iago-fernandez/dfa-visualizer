@@ -7,7 +7,7 @@ Thank you for your interest in improving the DFA Engine. This project focuses on
 To maintain $O(1)$ runtime performance and memory efficiency, all contributions must adhere to the following:
 
 * **Algorithmic Complexity:** Critical paths (state transitions, validation) must avoid linear searches ($O(n)$). Use hashmaps (dictionaries) or sets.
-* **Memory Optimization:** New classes must utilize `__slots__` to prevent dynamic dictionary creation (`__dict__`).
+* **Memory Optimization:** New classes must use `__slots__` to prevent dynamic dictionary creation (`__dict__`).
 * **Type Safety:** All function signatures and class attributes must use static type hints (`typing` module).
 * **Code Style:** Strict adherence to **PEP 8**.
 
@@ -19,7 +19,7 @@ To maintain $O(1)$ runtime performance and memory efficiency, all contributions 
     * `fix/`: Bug resolution.
     * `refactor/`: Performance or memory optimizations.
     * `docs/`: Documentation updates.
-3.  **Validation:** Ensure the engine runs error-free against the provided examples in `examples/` before submitting.
+3.  **Validation:** Ensure the test suite passes (`python -m unittest discover -s tests -v`) before submitting.
 
 ## Commit Guidelines
 
