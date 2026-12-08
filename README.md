@@ -1,4 +1,4 @@
-# DFA Engine & Visualizer
+# DFA Engine and Visualizer
 
 A simulation engine for **Deterministic Finite Automata (DFA)**. This tool enables the definition, execution, and visualization of automata using a high-performance Python core designed for algorithmic efficiency.
 
@@ -75,16 +75,18 @@ dfa-visualizer/
 │   ├── email_validator.txt
 │   └── binary_odd_validator.txt
 ├── src/
-│   ├── dfa.py                 # Runtime engine & Graphviz renderer
-│   ├── loader.py              # Parsing pipeline & validation
+│   ├── dfa.py                 # Runtime engine and Graphviz renderer
+│   ├── loader.py              # Parsing pipeline and validation
 │   └── utils.py               # ASCII range expansion logic
+├── tests/
+│   └── test_dfa.py            # Automated unit and example tests
 ├── assets/                    # Generated visualization artifacts
 ├── runner.py                  # CLI Entry point
 └── requirements.txt           # Dependencies
 
 ```
 
-## Installation & Setup
+## Installation and Setup
 
 ### Prerequisites
 
